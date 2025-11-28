@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="sidebar" id="sidebar">
+    <h2>Student Dashboard</h2>
+    <a href="#">🏠 Dashboard</a>
+    <a href="#">📚 Courses</a>
+    <a href="#">📝 Marks</a>a
+    <a href="#">🔔 Notifications</a>
+    <a href="#">⚙ Settings</a>
+  </div>
+  <div class="topbar">
+    <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+    <h2>Welcome, Student</h2>
+    <div>👤 Profile</div>
+  </div>
+  <main class="main">
+    <div class="grid">
+      <div class="card">
+        <h3>Total Courses</h3>
+        <p>6</p>
+      </div>
+
+      <div class="card">
+        <h3>Completed Assignments</h3>
+        <p>18</p>
+      </div>
+
+      <div class="card">
+        <h3>Average Marks</h3>
+        <p>87%</p>
+      </div>
+
+      <div class="card">
+        <h3>Upcoming Exams</h3>
+        <p>2</p>
+      </div>
+    </div>
+    <div class="section">
+      <h3>Notifications</h3>
+      <ul>
+        <li>New assignment added in Mathematics.</li>
+        <li>Your Internal Marks are updated.</li>
+        <li>Tomorrow is a holiday.</li>
+      </ul>
+    </div>
+    <div class="section">
+      <h3>Recent Activities</h3>
+      <ul>
+        <li>Submitted Physics lab record.</li>
+        <li>Attended DS Lecture.</li>
+        <li>Viewed Marks for Chemistry.</li>
+      </ul>
+    </div>
+
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
